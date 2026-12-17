@@ -1,0 +1,18 @@
+student_id,book_title,issue_date,return_date,status
+RBU001,Design and Analysis of Algorithms,2026-10-04,2026-10-18,Active
+RBU002,Discrete Mathematics,2026-09-30,2026-10-14,Active
+RBU004,Discrete Mathematics,2026-10-01,2026-10-15,Active
+RBU005,Theory of Computation,2026-10-03,2026-10-17,Active
+RBU010,Discrete Mathematics,2026-10-09,2026-10-23,Active
+RBU012,Python Programming,2026-10-11,2026-10-25,Active
+RBU016,Computer Networks,2026-10-08,2026-10-22,Active
+RBU020,Theory of Computation,2026-10-09,2026-10-23,Active
+RBU031,Theory of Computation,2026-10-03,2026-10-17,Active
+RBU036,Design and Analysis of Algorithms,2026-10-05,2026-10-19,Active
+RBU037,Design and Analysis of Algorithms,2026-09-25,2026-10-09,Active
+RBU051,Python Programming,2026-09-30,2026-10-14,Active
+RBU058,Python Programming,2026-10-07,2026-10-21,Active
+RBU060,Design and Analysis of Algorithms,2026-10-02,2026-10-16,Active
+RBU062,Design and Analysis of Algorithms,2026-09-27,2026-10-11,Active
+RBU063,Discrete Mathematics,2026-10-03,2026-10-17,Active
+RBU065,Discrete Mathematics,2026-10-02,2026-10-16,Active
