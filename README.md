@@ -6,7 +6,7 @@ A menu-driven Python program where a student logs in with their Student ID and c
 - Student login by Student ID or exact full name
 - Profile with enrolled subjects, credits and an attendance warning (below 75%)
 - Update enrolled subjects and add missing student details
-- SGPA simulator: enter expected marks, get an estimated SGPA and possible backlogs
+- SGPA(absoulute) simulator: enter expected marks, get an estimated SGPA and possible backlogs (SGPA translates 1:1 into a percentage i.e. SGPA x 10)
 - Library dashboard: active issued books with due dates, and full borrowing history
 - Class subject averages (mid-sem, out of 50). Only averages are shown, never other students' marks
 - Semester incentive points estimator
